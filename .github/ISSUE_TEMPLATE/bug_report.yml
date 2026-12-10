@@ -1,0 +1,59 @@
+name: Bug report / Báo lỗi
+description: Something in CarTools doesn't work as expected. / Một tính năng CarTools không hoạt động đúng.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please don't include your VIN, phone number, home address or exact map locations.
+        Cảm ơn bạn đã báo lỗi! Vui lòng không ghi số VIN, số điện thoại, địa chỉ nhà hay vị trí bản đồ chính xác.
+  - type: input
+    id: version
+    attributes:
+      label: CarTools version / Phiên bản CarTools
+      description: Shown in the app's Update tab. / Xem trong thẻ Cập nhật của ứng dụng.
+      placeholder: "1.35"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Khu vực
+      options:
+        - Drive dashboard / Bảng lái
+        - Floating HUD & climate / HUD nổi & điều hòa
+        - YouTube / picture-in-picture
+        - Online music / Nhạc trực tuyến
+        - Trips / Hành trình
+        - Updates / Cập nhật
+        - WebADB install page / Trang cài WebADB
+        - Other / Khác
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Chuyện gì đã xảy ra?
+      description: What you expected, and what happened instead. / Bạn mong đợi gì và thực tế ra sao.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Các bước tái hiện
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. See ...
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Ảnh chụp
+      description: A photo of the car screen or the WebADB page helps a lot. / Ảnh màn hình xe hoặc trang WebADB rất hữu ích.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety / An toàn
+      options:
+        - label: I was not using CarTools as the driver while driving. / Tôi không dùng CarTools khi đang lái xe.
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Install guide / Hướng dẫn cài đặt
+    url: https://github.com/henry0hai/CarTools/blob/main/docs/INSTALL.md
+    about: Step-by-step WebADB install. / Các bước cài qua WebADB.
+  - name: Troubleshooting / Xử lý sự cố
+    url: https://github.com/henry0hai/CarTools/blob/main/docs/TROUBLESHOOTING.md
+    about: Greyed-out buttons, permission repair, Waze pop-ups. / Nút bị mờ, sửa quyền, popup Waze.

@@ -1,0 +1,48 @@
+name: Install problem / Lỗi cài đặt
+description: The WebADB page won't install, a button stays grey, or my car isn't supported. / Trang WebADB không cài được, nút bị mờ hoặc xe không được hỗ trợ.
+labels: [install]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check [Troubleshooting](https://github.com/henry0hai/CarTools/blob/main/docs/TROUBLESHOOTING.md) first. Most problems are covered there.
+        Vui lòng xem [Xử lý sự cố](https://github.com/henry0hai/CarTools/blob/main/docs/TROUBLESHOOTING.vi.md) trước. Hầu hết lỗi đã có cách sửa ở đó.
+  - type: input
+    id: car
+    attributes:
+      label: Car and model year / Xe và đời xe
+      placeholder: Jaecoo J5 2025
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser and OS / Trình duyệt và hệ điều hành
+      options:
+        - Chrome on macOS
+        - Chrome on Windows
+        - Edge on Windows
+        - Chrome on Linux
+        - Other / Khác
+    validations:
+      required: true
+  - type: textarea
+    id: page
+    attributes:
+      label: WebADB page screenshot / Ảnh chụp trang WebADB
+      description: Include the diagnostics grid and the message under it. / Gồm bảng kiểm tra và thông báo bên dưới.
+    validations:
+      required: true
+  - type: textarea
+    id: adb
+    attributes:
+      label: ADB output (optional) / Kết quả lệnh ADB (không bắt buộc)
+      description: Output of the commands in Troubleshooting, if you ran them. / Kết quả các lệnh trong mục Xử lý sự cố, nếu đã chạy.
+      render: shell
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety / An toàn
+      options:
+        - label: The car was in Park with the parking brake on during the install. / Xe ở số P và đã kéo phanh tay trong lúc cài.
+          required: true
