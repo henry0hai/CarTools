@@ -26,7 +26,7 @@ CarTools là bộ điều khiển thông minh cho màn hình Jaecoo J5: theo dõ
 | **Bảng lái** | Tốc độ GPS, giới hạn tốc độ của đường, pin và quãng đường còn lại, bản đồ trực tiếp kèm giới hạn phía trước. |
 | **HUD nổi và điều hòa** | Chỉnh nhiệt độ hai bên, quạt, thông gió ghế và mức tái tạo năng lượng mà không rời bản đồ. |
 | **Ghi nhớ mức tái tạo năng lượng** | J5 đặt lại mức tái tạo năng lượng (regen) mỗi lần khởi động. CarTools lưu lựa chọn của bạn (Thấp, Trung bình hoặc Cao) và tự đặt lại khi xe khởi động, không cần chỉnh tay mỗi chuyến. |
-| **Wi-Fi và ứng dụng** | Xem nhanh Wi-Fi đang bật hay tắt và xe đang kết nối mạng nào, mở cài đặt Wi-Fi của xe chỉ với một chạm. Cùng thẻ này có danh sách ứng dụng đã cài và mở App Store. |
+| **Wi-Fi luôn bật** | Khi cài qua WebADB, xe được thiết lập để tự bật Wi-Fi sau mỗi lần khởi động và giữ Wi-Fi luôn bật, để nhạc, bản đồ và cập nhật sẵn sàng ngay. Thẻ **Wi-Fi & ứng dụng** cho biết xe đang kết nối mạng nào và mở cài đặt Wi-Fi của xe chỉ với một chạm. Thẻ này cũng có danh sách ứng dụng đã cài và mở App Store. |
 | **YouTube thu nhỏ (PiP)** | Xem video trong cửa sổ nhỏ nổi trên Waze hoặc VietMap, kèm HUD giới hạn tốc độ. |
 | **Nhạc trực tuyến** | Phát ZingMP3, NhacCuaTui, YouTube Music và nhiều trang khác ngay trong CarTools. Thanh nhạc hiện đúng bài đang phát ở mọi màn hình. |
 | **Hành trình tự động** | Mỗi chuyến đi được ghi lại với quãng đường, năng lượng, hiệu suất và mức hao pin khi đỗ xe. |

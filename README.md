@@ -26,7 +26,7 @@ CarTools adds a smart control layer to the Jaecoo J5 head unit. You can track th
 | **Drive dashboard** | GPS speed, the road's speed limit, battery and range, and a live map that shows the limits ahead. |
 | **Floating HUD and climate** | Change both temperatures, the fan, seat ventilation and energy recovery without leaving the map. |
 | **Energy Recovery memory** | The J5 resets the regen level every time it starts. CarTools saves your choice (Low, Medium or High) and sets it again automatically at startup, so you don't have to change it by hand on every trip. |
-| **Wi-Fi and apps** | See at a glance whether Wi-Fi is on and which network the car is connected to, and open the car's Wi-Fi settings in one tap. The same tab lists installed apps and opens the App Store. |
+| **Wi-Fi always on** | The WebADB install sets the car to turn Wi-Fi on automatically after every start and keep it on, so music, maps and updates are ready when you are. The **Wi-Fi & Apps** tab shows which network the car is connected to and opens the car's Wi-Fi settings in one tap. It also lists installed apps and opens the App Store. |
 | **YouTube picture-in-picture** | Watch video in a small window over Waze or VietMap, with the speed-limit HUD on top. |
 | **Online music** | Play ZingMP3, NhacCuaTui, YouTube Music and more inside CarTools. The music bar shows the current song on every screen. |
 | **Automatic trips** | CarTools records every drive with its distance, energy use and efficiency, plus how much battery the car loses while parked. |
