@@ -25,11 +25,19 @@ CarTools là bộ điều khiển thông minh cho màn hình Jaecoo J5: theo dõ
 |---|---|
 | **Bảng lái** | Tốc độ GPS, giới hạn tốc độ của đường, pin và quãng đường còn lại, bản đồ trực tiếp kèm giới hạn phía trước. |
 | **HUD nổi và điều hòa** | Chỉnh nhiệt độ hai bên, quạt, thông gió ghế và mức tái tạo năng lượng mà không rời bản đồ. |
+| **Ghi nhớ mức tái tạo năng lượng** | J5 đặt lại mức tái tạo năng lượng (regen) mỗi lần khởi động. CarTools lưu lựa chọn của bạn (Thấp, Trung bình hoặc Cao) và tự đặt lại khi xe khởi động, không cần chỉnh tay mỗi chuyến. |
+| **Wi-Fi và ứng dụng** | Xem nhanh Wi-Fi đang bật hay tắt và xe đang kết nối mạng nào, mở cài đặt Wi-Fi của xe chỉ với một chạm. Cùng thẻ này có danh sách ứng dụng đã cài và mở App Store. |
 | **YouTube thu nhỏ (PiP)** | Xem video trong cửa sổ nhỏ nổi trên Waze hoặc VietMap, kèm HUD giới hạn tốc độ. |
 | **Nhạc trực tuyến** | Phát ZingMP3, NhacCuaTui, YouTube Music và nhiều trang khác ngay trong CarTools. Thanh nhạc hiện đúng bài đang phát ở mọi màn hình. |
 | **Hành trình tự động** | Mỗi chuyến đi được ghi lại với quãng đường, năng lượng, hiệu suất và mức hao pin khi đỗ xe. |
 | **Tắt popup Waze** | Ẩn popup "Cancel · Check" do Waze Mod gây ra. Waze vẫn hoạt động bình thường. Chỉ cần làm một lần từ trang WebADB. |
 | **Cập nhật qua mạng** | Sau lần cài đầu tiên, bản mới được cập nhật ngay trong ứng dụng. Không cần dùng lại máy tính. |
+
+## Tối ưu riêng cho Jaecoo J5
+
+Màn hình J5 có CPU và RAM hạn chế, nên CarTools được thiết kế và tối ưu **chỉ cho J5**. Giao diện, chất lượng video (YouTube phát ở 480p), HUD nổi và các dịch vụ chạy nền đều được giữ nhẹ để không làm chậm hệ thống, dẫn đường hay nhạc của xe. Đây cũng là lý do trang cài đặt không cho cài trên xe hoặc màn hình khác.
+
+Mỗi bản cập nhật đều tiếp tục cải thiện điều này: giúp CarTools chạy hiệu quả hơn và mượt hơn trên J5. Nếu thấy ứng dụng chạy chậm trên xe của bạn, hãy [báo cho chúng tôi](../../issues/new/choose).
 
 ## Ảnh chụp màn hình
 

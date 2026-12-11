@@ -25,11 +25,19 @@ CarTools adds a smart control layer to the Jaecoo J5 head unit. You can track th
 |---|---|
 | **Drive dashboard** | GPS speed, the road's speed limit, battery and range, and a live map that shows the limits ahead. |
 | **Floating HUD and climate** | Change both temperatures, the fan, seat ventilation and energy recovery without leaving the map. |
+| **Energy Recovery memory** | The J5 resets the regen level every time it starts. CarTools saves your choice (Low, Medium or High) and sets it again automatically at startup, so you don't have to change it by hand on every trip. |
+| **Wi-Fi and apps** | See at a glance whether Wi-Fi is on and which network the car is connected to, and open the car's Wi-Fi settings in one tap. The same tab lists installed apps and opens the App Store. |
 | **YouTube picture-in-picture** | Watch video in a small window over Waze or VietMap, with the speed-limit HUD on top. |
 | **Online music** | Play ZingMP3, NhacCuaTui, YouTube Music and more inside CarTools. The music bar shows the current song on every screen. |
 | **Automatic trips** | CarTools records every drive with its distance, energy use and efficiency, plus how much battery the car loses while parked. |
 | **Waze pop-up fix** | Hides the "Cancel · Check" pop-ups that Waze Mod triggers. Waze keeps working. This is done once from the WebADB page. |
 | **Cloud updates** | After the first install, new versions arrive inside the app. You don't need a laptop again. |
+
+## Built for the Jaecoo J5
+
+The J5 head unit has a limited CPU and RAM, so CarTools is made and tuned **for the J5 only**. Screens, video quality (YouTube plays at 480p), the floating HUD and background services are all kept light so they don't slow down the car's own system, navigation or music. This is also why the installer refuses other cars and head units.
+
+Every update keeps working on this: making CarTools more efficient and helping the J5 run it smoothly. If something feels slow on your car, please [report it](../../issues/new/choose).
 
 ## Screenshots
 
