@@ -30,7 +30,7 @@ CarTools adds a smart control layer to the Jaecoo J5 head unit. You can track th
 | **YouTube picture-in-picture** | Watch video in a small window over Waze or VietMap, with the speed-limit HUD on top. |
 | **Online music** | Play ZingMP3, NhacCuaTui, YouTube Music and more inside CarTools. The music bar shows the current song on every screen. |
 | **Automatic trips** | CarTools records every drive with its distance, energy use and efficiency, plus how much battery the car loses while parked. |
-| **Waze pop-up fix** | Hides the "Cancel · Check" pop-ups that Waze Mod triggers. Waze keeps working. This is done once from the WebADB page. |
+| **Pop-up fix** | Hides the "Cancel · Check" pop-up banners the J5 shows for app notifications (Waze Mod and other apps you installed). Apps installed later are covered too, and the apps keep working. Tick any app that should keep its notifications. This is done once from the WebADB page. |
 | **Cloud updates** | After the first install, new versions arrive inside the app. You don't need a laptop again. |
 
 ## Built for the Jaecoo J5

@@ -83,9 +83,13 @@ adb shell dumpsys package com.cartools.ctrl | grep -E "codePath|versionName|pkgF
 - Use the **same browser and laptop** you started with. The page remembers the install in progress there.
 - If it still doesn't appear, open CarTools on the car. If it opens and the **Update** tab works, the install is done.
 
-## A "Cancel · Check" pop-up keeps appearing with Waze
+## A "Cancel · Check" pop-up keeps appearing
 
-This is the J5's notification banner for Waze Mod's background service, not a CarTools bug. On the WebADB page, connect and press **Hide Waze pop-ups**. Waze and its floating bubble keep working. **Allow Waze notifications** undoes it. Reinstalling Waze also resets it.
+This is the J5's own banner for app notifications, not a CarTools bug. It often comes from Waze Mod's background service, but any app you installed can trigger it. The app's icon sits between Cancel and Check.
+
+On the WebADB page, connect and press **Hide pop-ups from all apps**. This turns off notifications for every app you installed yourself. Apps installed later are covered within about 15 seconds. Built-in car apps, calls and CarTools are not touched, and the apps keep working. Tick an app before pressing the button to keep its notifications. **Turn off the pop-up fix** undoes it.
+
+To fix only Waze, use **Hide Waze pop-ups** instead. Waze and its floating bubble keep working. **Allow Waze notifications** undoes it. Reinstalling Waze also resets it.
 
 ## Still stuck?
 

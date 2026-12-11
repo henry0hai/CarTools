@@ -30,7 +30,7 @@ CarTools là bộ điều khiển thông minh cho màn hình Jaecoo J5: theo dõ
 | **YouTube thu nhỏ (PiP)** | Xem video trong cửa sổ nhỏ nổi trên Waze hoặc VietMap, kèm HUD giới hạn tốc độ. |
 | **Nhạc trực tuyến** | Phát ZingMP3, NhacCuaTui, YouTube Music và nhiều trang khác ngay trong CarTools. Thanh nhạc hiện đúng bài đang phát ở mọi màn hình. |
 | **Hành trình tự động** | Mỗi chuyến đi được ghi lại với quãng đường, năng lượng, hiệu suất và mức hao pin khi đỗ xe. |
-| **Tắt popup Waze** | Ẩn popup "Cancel · Check" do Waze Mod gây ra. Waze vẫn hoạt động bình thường. Chỉ cần làm một lần từ trang WebADB. |
+| **Chặn popup** | Ẩn popup "Cancel · Check" mà J5 hiện cho thông báo ứng dụng (Waze Mod và các ứng dụng bạn tự cài). Ứng dụng cài sau cũng được chặn, và các ứng dụng vẫn hoạt động bình thường. Đánh dấu ứng dụng nào muốn giữ thông báo. Chỉ cần làm một lần từ trang WebADB. |
 | **Cập nhật qua mạng** | Sau lần cài đầu tiên, bản mới được cập nhật ngay trong ứng dụng. Không cần dùng lại máy tính. |
 
 ## Tối ưu riêng cho Jaecoo J5

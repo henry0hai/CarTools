@@ -83,9 +83,13 @@ adb shell dumpsys package com.cartools.ctrl | grep -E "codePath|versionName|pkgF
 - Dùng **cùng trình duyệt và cùng máy tính** lúc bắt đầu. Trang ghi nhớ quá trình cài trên máy đó.
 - Nếu vẫn không thấy, mở CarTools trên xe. Nếu ứng dụng mở được và thẻ **Cập nhật** hoạt động, việc cài đặt đã xong.
 
-## Popup "Cancel · Check" hay hiện khi dùng Waze
+## Popup "Cancel · Check" hay hiện
 
-Đây là thông báo của J5 cho dịch vụ nền của Waze Mod, không phải lỗi CarTools. Trên trang WebADB, kết nối rồi bấm **Ẩn popup Waze**. Waze và bong bóng nổi vẫn hoạt động. Bấm **Cho phép thông báo Waze** để hoàn tác. Cài lại Waze cũng sẽ đặt lại.
+Đây là popup riêng của J5 cho thông báo ứng dụng, không phải lỗi CarTools. Thường do dịch vụ nền của Waze Mod, nhưng ứng dụng nào bạn tự cài cũng có thể gây ra. Biểu tượng của ứng dụng nằm giữa Cancel và Check.
+
+Trên trang WebADB, kết nối rồi bấm **Ẩn popup của mọi ứng dụng**. Thao tác này tắt thông báo của mọi ứng dụng bạn tự cài. Ứng dụng cài sau sẽ được chặn trong khoảng 15 giây. Ứng dụng gốc của xe, cuộc gọi và CarTools không bị ảnh hưởng, và các ứng dụng vẫn chạy bình thường. Đánh dấu ứng dụng trước khi bấm nếu muốn giữ thông báo của nó. Bấm **Tắt chặn popup** để hoàn tác.
+
+Nếu chỉ muốn xử lý Waze, dùng **Ẩn popup Waze**. Waze và bong bóng nổi vẫn hoạt động. Bấm **Cho phép thông báo Waze** để hoàn tác. Cài lại Waze cũng sẽ đặt lại.
 
 ## Vẫn chưa được?
 

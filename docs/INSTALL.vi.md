@@ -58,6 +58,6 @@ Nút **Cài CarTools** và **Hoàn tất cài đặt** chỉ bấm được khi 
 
 - **Cập nhật**: mở CarTools → thẻ **Cập nhật**. Không cần dùng lại máy tính.
 - **Kiểm tra quyền**: nếu một tính năng ngừng hoạt động sau khi cập nhật, hãy kết nối lại và dùng **Kiểm tra quyền** trên trang cài đặt. Nếu thiếu quyền, chọn ô sửa quyền và bấm **Sao lưu và sửa quyền**.
-- **Popup Waze**: nếu dùng Waze Mod và hay thấy popup "Cancel · Check", hãy kết nối và bấm **Ẩn popup Waze**. Bấm **Cho phép thông báo Waze** để hoàn tác.
+- **Popup từ ứng dụng**: nếu hay thấy popup "Cancel · Check", hãy kết nối và bấm **Ẩn popup của mọi ứng dụng**. Thao tác này tắt thông báo của mọi ứng dụng bạn tự cài, kể cả ứng dụng cài sau này. Ứng dụng gốc của xe, cuộc gọi và CarTools không bị ảnh hưởng. Đánh dấu ứng dụng trước nếu muốn giữ thông báo của nó. Bấm **Tắt chặn popup** để hoàn tác. Nếu chỉ muốn xử lý Waze, dùng **Ẩn popup Waze**; bấm **Cho phép thông báo Waze** để hoàn tác.
 
 Gặp khó khăn? Xem **[Xử lý sự cố](TROUBLESHOOTING.vi.md)**.

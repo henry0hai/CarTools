@@ -58,6 +58,6 @@ You can't press **Install CarTools** or **Finish installation** until all 4 boxe
 
 - **Updates**: open CarTools → **Update** tab. You won't need the laptop again.
 - **Check permissions**: if a feature stops working after an update, connect again and use **Check permissions** on the installer page. If anything is missing, tick the repair box and press **Back up & repair permissions**.
-- **Waze pop-ups**: if you use Waze Mod and keep seeing a "Cancel · Check" pop-up, connect and press **Hide Waze pop-ups**. **Allow Waze notifications** undoes it.
+- **Pop-ups from apps**: if you keep seeing a "Cancel · Check" pop-up, connect and press **Hide pop-ups from all apps**. It turns off notifications for every app you installed yourself, including apps you install later. Built-in car apps, calls and CarTools are not touched. Tick an app first to keep its notifications. **Turn off the pop-up fix** undoes it. To fix only Waze instead, use **Hide Waze pop-ups**; **Allow Waze notifications** undoes that.
 
 Stuck? See **[Troubleshooting](TROUBLESHOOTING.md)**.
